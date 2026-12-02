@@ -42,7 +42,7 @@
   .catalogos{margin-top:-34px;display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));position:relative;z-index:2}
   .catalogo{background:var(--card);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 10px 28px rgba(20,60,55,.14);border:1px solid #e3efec;transition:transform .15s ease,box-shadow .15s ease}
   .catalogo:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(20,60,55,.2)}
-  .catalogo .thumb{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;background:#eef5f3}
+  .catalogo .thumb{width:100%;aspect-ratio:1200/630;object-fit:cover;object-position:top;display:block;background:#eef5f3;border-bottom:1px solid #e3efec}
   .catalogo .info{padding:20px 22px 24px}
   .catalogo h2{font-size:21px;margin:0 0 6px}
   .catalogo p{margin:0;color:var(--muted);font-size:14.5px}
@@ -78,7 +78,7 @@
 <div class="wrap">
   <section class="catalogos">
     <a class="catalogo" href="https://grafipediasalta.github.io/catalogo/" target="_blank" rel="noopener">
-      <img class="thumb" src="a/thumb-agendas.webp" alt="Catálogo de agendas 2027">
+      <img class="thumb" src="a/preview-agendas.webp" alt="Catálogo de agendas 2027">
       <div class="info">
         <h2>📒 Agendas 2027</h2>
         <p>Personalizadas, por profesión y de bienestar. PDF listo para imprimir.</p>
@@ -86,7 +86,7 @@
       </div>
     </a>
     <a class="catalogo" href="https://grafipediasalta.github.io/catalogo-invitaciones/" target="_blank" rel="noopener">
-      <img class="thumb" src="a/thumb-invitaciones.webp" alt="Catálogo de invitaciones digitales">
+      <img class="thumb" src="a/preview-invitaciones.webp" alt="Catálogo de invitaciones digitales">
       <div class="info">
         <h2>💌 Invitaciones digitales</h2>
         <p>Bodas, XV, cumpleaños, bautismos y baby showers, listas para WhatsApp.</p>
