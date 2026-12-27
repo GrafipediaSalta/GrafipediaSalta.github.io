@@ -50,7 +50,7 @@ a{color:inherit}
 .panel .abrir{display:block;margin:12px 0 26px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
 .panel .fono{margin:0 auto;flex:none}
 .panel:hover .abrir{text-decoration-thickness:3px}
-.lunula{--f:#f3dcd4;--t:#3b2321}.ines{--f:#2e5a3c;--t:#fff}.don{--f:#f2b705;--t:#17191c}
+.lunula{--f:#f3dcd4;--t:#3b2321}.ines{--f:#2e5a3c;--t:#fff}.don{--f:#f2b705;--t:#17191c}.percha{--f:#a9b8c9;--t:#1f3a34}
 
 /* tira de invitaciones */
 .invita{background:#10263a;color:#fff;padding-right:0}
