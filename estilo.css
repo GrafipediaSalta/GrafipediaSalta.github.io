@@ -26,8 +26,8 @@ a{color:inherit}
 /* cabecera */
 .cabeza{background:linear-gradient(112deg,#08776e,#0a5c8c 55%,#0b45a3);color:#fff;padding:0 var(--lado);overflow:hidden}
 .barra{display:flex;align-items:center;gap:8px 28px;padding:18px 0}
-.barra .logo{margin-right:auto;align-self:flex-start;margin-top:-18px;padding:16px 16px 12px;background:#fff;border-radius:0 0 18px 18px}
-.barra .logo img{width:88px;height:auto}
+.barra .logo{margin-right:auto}
+.barra .logo img{width:112px;height:auto}
 .barra nav{display:flex;gap:4px}
 .barra nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500}
 .barra nav a:hover,.barra nav [aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
