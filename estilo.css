@@ -126,3 +126,80 @@ details p{padding:0 0 22px;max-width:42em;color:var(--gris)}
 }
 @media(max-width:480px){.boton{width:100%}.barra .boton{width:auto;min-height:44px;padding:8px 18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ===== catálogos de invitaciones y agendas ===== */
+.celeste .encabezado p,.gris{color:var(--gris)}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.filtros button,.filtros a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid currentColor;border-radius:999px;background:none;color:inherit;font:500 16px Outfit,sans-serif;text-decoration:none;cursor:pointer}
+.filtros button:hover,.filtros a:hover{text-decoration:underline;text-underline-offset:4px}
+.filtros [aria-pressed=true]{background:#fff;color:var(--tinta);border-color:#fff}
+.vivas{padding-right:var(--lado)}
+.muestras{display:grid;grid-template-columns:repeat(5,1fr);gap:34px 20px;margin:0;padding:0;list-style:none}
+.muestras a{display:block;text-decoration:none}
+.muestras img{width:100%;height:auto;aspect-ratio:390/844;object-fit:cover;border-radius:22px}
+.muestras b{display:block;margin-top:14px;font-weight:600;font-size:18px;line-height:1.25}
+.muestras span{color:#cddae3;font-size:16px}
+.muestras a:hover b{text-decoration:underline;text-underline-offset:4px}
+.rejilla{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 20px}
+.rejilla.chica{grid-template-columns:repeat(5,1fr)}
+.lamina{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:500 17px/1.3 Outfit,sans-serif;text-align:left;cursor:zoom-in}
+.lamina img{width:100%;height:auto;border-radius:12px;margin-bottom:10px;box-shadow:0 10px 24px -14px rgba(16,38,58,.55)}
+.chica .lamina img{border-radius:4px}
+.lamina:hover{text-decoration:underline;text-underline-offset:4px}
+.tapa3{padding-left:20px}
+.trio.tapa3{height:480px}
+.trio.tapa3 img{flex:none;width:250px;height:auto;align-self:flex-start;border-radius:5px;box-shadow:0 24px 50px -18px rgba(6,20,34,.7)}
+.trio.tapa3 img:nth-child(odd){width:212px;margin-top:70px}
+.trio.tapa3 img:nth-child(2){margin:0 -46px;z-index:1}
+.agendas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.agenda{display:flex;flex-direction:column;padding:28px;border-radius:24px;background:var(--tono);text-decoration:none}
+.agenda h3{font-size:22px}
+.agenda p{margin-top:8px}
+.agenda strong{display:block;margin-top:12px;font-weight:600;font-size:19px}
+.agenda .abrir{display:block;margin:4px 0 24px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
+.agenda img{width:62%;height:auto;margin:auto auto 0;border-radius:4px;box-shadow:0 18px 34px -16px rgba(16,38,58,.6)}
+.agenda:hover .abrir{text-decoration-thickness:3px}
+.lineas .seccion+.seccion{padding-top:0}
+.ficha{display:grid;grid-template-columns:1.2fr 1fr;gap:32px 72px;align-items:center;padding:36px var(--lado) 72px;background:var(--tono)}
+.ficha .volver{grid-column:1/-1;display:inline-flex;align-items:center;min-height:44px;font-weight:600;justify-self:start}
+.ficha h1{font-size:clamp(34px,4.4vw,52px)}
+h1 em,h2 em{font-style:normal}
+.ficha p{margin-top:16px;max-width:36em}
+.ficha>img{width:min(100%,340px);height:auto;margin:0 auto;border-radius:5px;box-shadow:0 26px 50px -20px rgba(16,38,58,.65)}
+.datos{display:flex;flex-wrap:wrap;gap:14px 32px;margin:26px 0 0}
+.datos div{display:flex;flex-direction:column}
+.datos b{font-weight:600;font-size:26px;line-height:1.1}
+.pasos.cuatro{grid-template-columns:repeat(4,1fr)}
+.cierre .cifra{font-size:clamp(44px,6vw,68px);font-weight:600;line-height:1;margin-top:18px}
+.regalo{display:grid;grid-template-columns:180px 1fr;gap:32px;align-items:center;text-decoration:none}
+.regalo img{width:100%;height:auto;border-radius:4px;box-shadow:0 14px 28px -14px rgba(16,38,58,.6)}
+.regalo .abrir{display:block;margin-top:10px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
+.seccion>p.nota{margin-top:24px;color:var(--gris)}
+.descarga{display:grid;grid-template-columns:1fr auto;gap:20px 48px;align-items:center;margin-top:52px;padding-top:36px;border-top:1px solid var(--linea)}
+[hidden]{display:none!important}
+
+/* visor de láminas */
+.visor{border:0;padding:0 4px 8px;background:none;color:#fff;max-width:96vw;max-height:96vh;margin:auto}
+.visor::backdrop{background:rgba(9,22,34,.9)}
+.visor img{max-height:calc(96vh - 150px);width:auto;margin:0 auto;border-radius:6px}
+.visor p{padding:4px 0 10px;text-align:center;font-weight:600}
+.visor div{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}
+.visor button,.visor a{display:inline-flex;align-items:center;justify-content:center;min-width:48px;min-height:46px;padding:0 18px;border:0;border-radius:999px;background:#fff;color:var(--tinta);font:600 16px Outfit,sans-serif;text-decoration:none;cursor:pointer}
+
+@media(max-width:1000px){.muestras{grid-template-columns:repeat(4,1fr)}.rejilla.chica{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:820px){
+ .vivas{padding-right:var(--lado)}
+ .muestras{grid-template-columns:1fr 1fr;gap:26px 14px}
+ .rejilla,.rejilla.chica{grid-template-columns:1fr 1fr;gap:22px 14px}
+ .agendas{grid-template-columns:1fr}
+ .agenda{display:grid;grid-template-columns:1fr 116px;gap:0 18px;padding:22px;align-content:start}
+ .agenda>*{grid-column:1}
+ .agenda .abrir{margin-bottom:0}
+ .agenda img{grid-column:2;grid-row:1/span 5;width:100%;margin:0}
+ .ficha{grid-template-columns:1fr;padding:16px var(--lado) 52px;gap:24px}
+ .ficha>img{width:210px;grid-row:2}
+ .pasos.cuatro,.descarga,.regalo{grid-template-columns:1fr}
+ .regalo img{width:160px}
+ .trio.tapa3{height:330px}
+ .trio.tapa3 img{width:176px}.trio.tapa3 img:nth-child(odd){width:150px;margin-top:46px}.trio.tapa3 img:nth-child(2){margin:0 -34px}
+}
